@@ -5,4 +5,5 @@
 луча программа находит первую непустую клетку которую пересечёт луч на своём пути, вычисляет до неё расстояние и записывает в массив расстояний. 
 
 Запускать программу нужно так: ./main occupancy_grid_message x y output_file
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
  
