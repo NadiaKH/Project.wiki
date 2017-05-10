@@ -21,8 +21,9 @@
 [[https://github.com/NadiaKH/Project/blob/master/test1.gif|alt=test_map_image]]
 
 
-Получившийся файл с Laser scan message лежит в этом репозитории вместе с кодом здесь:
+Входной файл occupancy_grid_msg_3.txt лежит здесь:
 
+Получившийся файл с Laser scan message лежит здесь:
 https://github.com/NadiaKH/Project/blob/master/laser_scan_msg.txt
 
 
