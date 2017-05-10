@@ -22,6 +22,7 @@
 
 
 Входной файл occupancy_grid_msg_3.txt лежит здесь:
+https://github.com/NadiaKH/Project/blob/master/occupancy_grid_msg_3.txt
 
 Получившийся файл с Laser scan message лежит здесь:
 https://github.com/NadiaKH/Project/blob/master/laser_scan_msg.txt
