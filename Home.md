@@ -23,4 +23,4 @@
 
 Получившийся файл с Laser scan message лежит в этом репозитории вместе с кодом здесь:
 
-https://github.com/NadiaKH/Project
+https://github.com/NadiaKH/Project/blob/master/laser_scan_msg.txt
