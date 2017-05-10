@@ -7,5 +7,7 @@
 Запускать программу нужно так: ./main occupancy_grid_message x y output_file
 
 Тест:
+
+
 [[https://github.com/NadiaKH/Project/blob/master/test1.gif|alt=test_map_image]]
  
