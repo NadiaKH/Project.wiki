@@ -7,6 +7,30 @@
 Запускать программу нужно так: ./main occupancy_grid_message x y output_file
 
 Тест:
+./main occupancy_grid_msg_3.txt 0.2 0.2 laser_scan_msg.txt
+Что записано в occupancy_grid_msg_3.txt
+Header
+seq: 0
+sec: 1494303113
+nsec: 0
+frame_id: 0
+
+MapMetaData
+sec: 1494303113
+nsec: 0
+resolution: 0.05
+width: 32
+height: 32
+point_x: -13.8
+point_y: -12.2
+point_z: 0
+orient_x: 0
+orient_y: 0
+orient_z: 0
+orient_w: 0
+
+Дальше там записана эта карта:
+
 
 
 [[https://github.com/NadiaKH/Project/blob/master/test1.gif|alt=test_map_image]]
