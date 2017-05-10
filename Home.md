@@ -24,3 +24,9 @@
 Получившийся файл с Laser scan message лежит в этом репозитории вместе с кодом здесь:
 
 https://github.com/NadiaKH/Project/blob/master/laser_scan_msg.txt
+
+
+Вывод на экран при отладке:
+(X на карте - положение сканера)
+
+[[https://github.com/NadiaKH/Project/blob/master/scr.png]]
