@@ -4,20 +4,5 @@
 и по карте строится массив расстояний. Из точки в которой находится сканер проводятся лучи под разными углами. Для каждого 
 луча программа находит первую непустую клетку которую пересечёт луч на своём пути, вычисляет до неё расстояние и записывает в массив расстояний. 
 
-Структура папок:
-    -laser_scan
-        -Makefile
-        -src
-            -main.cpp
-            -map.cpp
-            -occupancy_grid.cpp
-            -diff_func.cpp
-            -debug_output.cpp     
-        -include
-            -map.h
-            -occupancy_grid.h
-            -diff_func.h
-            -debug_output.h     
-
 Запускать программу нужно так ./main occupancy_grid_message x y output_file
  
